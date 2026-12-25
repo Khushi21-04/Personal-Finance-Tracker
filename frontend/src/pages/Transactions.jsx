@@ -24,7 +24,7 @@ function Transactions() {
       const token = localStorage.getItem("token");
 
       const response = await axios.get(
-        "http://localhost:5000/api/transactions",
+        "https://personal-finance-tracker-ah3k.onrender.com/api/transactions",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -53,7 +53,7 @@ function Transactions() {
     try {
       if (editId) {
         await axios.put(
-          `http://localhost:5000/api/transactions/${editId}`,
+          `https://personal-finance-tracker-ah3k.onrender.com/api/transactions/${editId}`,
           formData,
           {
             headers: {
@@ -64,7 +64,7 @@ function Transactions() {
 
         alert("Transaction Updated Successfully!");
       } else {
-        await axios.post("http://localhost:5000/api/transactions", formData, {
+        await axios.post("https://personal-finance-tracker-ah3k.onrender.com/api/transactions", formData, {
           headers: {
             Authorization: `Bearer ${token}`,
           },
@@ -114,7 +114,7 @@ function Transactions() {
     try {
       const token = localStorage.getItem("token");
 
-      await axios.delete(`http://localhost:5000/api/transactions/${id}`, {
+      await axios.delete(`https://personal-finance-tracker-ah3k.onrender.com/api/transactions/${id}`, {
         headers: {
           Authorization: `Bearer ${token}`,
         },

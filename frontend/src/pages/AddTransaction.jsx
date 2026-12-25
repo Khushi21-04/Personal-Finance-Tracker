@@ -23,7 +23,7 @@ function AddTransaction() {
     try {
       const token = localStorage.getItem("token");
 
-      await axios.post("http://localhost:5000/api/transactions", formData, {
+      await axios.post("https://personal-finance-tracker-ah3k.onrender.com/api/transactions", formData, {
         headers: {
           Authorization: `Bearer ${token}`,
         },

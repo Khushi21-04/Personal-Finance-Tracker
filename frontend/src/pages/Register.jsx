@@ -22,7 +22,7 @@ function Register() {
 
     try {
       const response = await axios.post(
-        "http://localhost:5000/api/auth/register",
+        "https://personal-finance-tracker-ah3k.onrender.com/api/auth/register",
         formData,
       );
 

@@ -19,7 +19,7 @@ function Dashboard() {
       const token = localStorage.getItem("token");
 
       const response = await axios.get(
-        "http://localhost:5000/api/transactions",
+        "https://personal-finance-tracker-ah3k.onrender.com/api/transactions",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -37,7 +37,7 @@ function Dashboard() {
     try {
       const token = localStorage.getItem("token");
 
-      await axios.delete(`http://localhost:5000/api/transactions/${id}`, {
+      await axios.delete(`https://personal-finance-tracker-ah3k.onrender.com/api/transactions/${id}`, {
         headers: {
           Authorization: `Bearer ${token}`,
         },
