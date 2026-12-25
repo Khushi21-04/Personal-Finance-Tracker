@@ -1,3 +1,4 @@
+
 import React from "react";
 import { Routes, Route } from "react-router-dom";
 
@@ -6,6 +7,7 @@ import Register from "./pages/Register";
 import Dashboard from "./pages/Dashboard";
 import AddTransaction from "./pages/AddTransaction";
 import EditTransaction from "./pages/EditTransaction";
+import Transactions from "./pages/Transactions";
 
 function App() {
   return (
@@ -18,7 +20,12 @@ function App() {
 
       <Route path="/add-transaction" element={<AddTransaction />} />
 
-      <Route path="/edit-transaction/:id" element={<EditTransaction />} />
+      <Route path="/transactions" element={<Transactions />} />
+
+      <Route
+        path="/edit-transaction/:id"
+        element={<EditTransaction />}
+      />
     </Routes>
   );
 }
