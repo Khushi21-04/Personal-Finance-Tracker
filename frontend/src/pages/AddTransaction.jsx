@@ -2,6 +2,8 @@
 import React, { useState } from "react";
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
+import Navbar from "../components/Navbar";
+import "../styles/AddTransaction.css";
 
 function AddTransaction() {
   const navigate = useNavigate();
@@ -38,9 +40,7 @@ function AddTransaction() {
       );
 
       alert("Transaction Added Successfully");
-
       navigate("/transactions");
-
     } catch (error) {
       console.log(error);
       alert("Error adding transaction");
@@ -48,52 +48,113 @@ function AddTransaction() {
   };
 
   return (
-    <div>
-      <h1>Add Transaction</h1>
+    <div className="add-transaction-page">
+      <Navbar />
 
-      <form onSubmit={handleSubmit}>
-        <input
-          type="text"
-          name="title"
-          placeholder="Title"
-          value={formData.title}
-          onChange={handleChange}
-          required
-        />
+      <main className="add-transaction-container">
+        <div className="add-transaction-heading">
+          <p className="add-transaction-eyebrow">PERSONAL FINANCE MANAGER</p>
+          <h1>Add New Transaction</h1>
+          <p>Record your income or expenses and keep your finances organised.</p>
+        </div>
 
-        <input
-          type="number"
-          name="amount"
-          placeholder="Amount"
-          value={formData.amount}
-          onChange={handleChange}
-          required
-        />
+        <div className="add-transaction-card">
+          <div className="form-card-heading">
+            <h2>Transaction Details</h2>
+            <p>Enter the details of your transaction below.</p>
+          </div>
 
-        <select name="type" value={formData.type} onChange={handleChange}>
-          <option value="income">Income</option>
-          <option value="expense">Expense</option>
-        </select>
+          <form onSubmit={handleSubmit} className="add-transaction-form">
+            <div className="add-form-group">
+              <label htmlFor="title">Transaction Title</label>
+              <input
+                id="title"
+                type="text"
+                name="title"
+                placeholder="e.g. Monthly Salary, Grocery Shopping"
+                value={formData.title}
+                onChange={handleChange}
+                required
+              />
+            </div>
 
-        <input
-          type="text"
-          name="category"
-          placeholder="Category"
-          value={formData.category}
-          onChange={handleChange}
-          required
-        />
+            <div className="add-form-row">
+              <div className="add-form-group">
+                <label htmlFor="amount">Amount (₹)</label>
+                <input
+                  id="amount"
+                  type="number"
+                  name="amount"
+                  placeholder="Enter amount"
+                  min="0.01"
+                  step="0.01"
+                  value={formData.amount}
+                  onChange={handleChange}
+                  required
+                />
+              </div>
 
-        <input
-          type="date"
-          name="date"
-          value={formData.date}
-          onChange={handleChange}
-          required
-        />
+              <div className="add-form-group">
+                <label htmlFor="type">Transaction Type</label>
+                <select
+                  id="type"
+                  name="type"
+                  value={formData.type}
+                  onChange={handleChange}
+                >
+                  <option value="income">Income</option>
+                  <option value="expense">Expense</option>
+                </select>
+              </div>
+            </div>
 
-        <button type="submit">Add Transaction</button>
-      </form>
+            <div className="add-form-row">
+              <div className="add-form-group">
+                <label htmlFor="category">Category</label>
+                <input
+                  id="category"
+                  type="text"
+                  name="category"
+                  placeholder="e.g. Food, Travel, Salary"
+                  value={formData.category}
+                  onChange={handleChange}
+                  required
+                />
+              </div>
+
+              <div className="add-form-group">
+                <label htmlFor="date">Transaction Date</label>
+                <input
+                  id="date"
+                  type="date"
+                  name="date"
+                  value={formData.date}
+                  onChange={handleChange}
+                  required
+                />
+              </div>
+            </div>
+
+            <div className="add-form-actions">
+              <button
+                type="button"
+                className="add-cancel-button"
+                onClick={() => navigate("/transactions")}
+              >
+                Cancel
+              </button>
+
+              <button type="submit" className="add-submit-button">
+                Add Transaction
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <p className="add-transaction-note">
+          Keep your financial records updated to understand your spending habits.
+        </p>
+      </main>
     </div>
   );
 }

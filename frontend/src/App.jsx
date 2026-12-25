@@ -2,6 +2,8 @@
 import React from "react";
 import { Routes, Route } from "react-router-dom";
 
+import { ThemeProvider } from "./ThemeContext";
+
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Dashboard from "./pages/Dashboard";
@@ -11,22 +13,24 @@ import Transactions from "./pages/Transactions";
 
 function App() {
   return (
-    <Routes>
-      <Route path="/" element={<Login />} />
+    <ThemeProvider>
+      <Routes>
+        <Route path="/" element={<Login />} />
 
-      <Route path="/register" element={<Register />} />
+        <Route path="/register" element={<Register />} />
 
-      <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/dashboard" element={<Dashboard />} />
 
-      <Route path="/add-transaction" element={<AddTransaction />} />
+        <Route path="/add-transaction" element={<AddTransaction />} />
 
-      <Route path="/transactions" element={<Transactions />} />
+        <Route path="/transactions" element={<Transactions />} />
 
-      <Route
-        path="/edit-transaction/:id"
-        element={<EditTransaction />}
-      />
-    </Routes>
+        <Route
+          path="/edit-transaction/:id"
+          element={<EditTransaction />}
+        />
+      </Routes>
+    </ThemeProvider>
   );
 }
 

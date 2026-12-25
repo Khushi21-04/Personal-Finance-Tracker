@@ -1,0 +1,198 @@
+
+.edit-transaction-page {
+  min-height: 100vh;
+  background: #faf8fd;
+  color: #302744;
+  font-family: "DM Sans", sans-serif;
+}
+
+.edit-transaction-container {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 45px 25px 55px;
+}
+
+.edit-transaction-heading {
+  margin-bottom: 28px;
+}
+
+.edit-transaction-eyebrow {
+  margin: 0 0 10px;
+  color: #896bb9;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.edit-transaction-heading h1 {
+  margin: 0;
+  color: #302744;
+  font-family: "Outfit", sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.edit-transaction-heading > p:last-child {
+  margin: 9px 0 0;
+  color: #898293;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.edit-transaction-card {
+  padding: 32px;
+  border: 1px solid #ece6f4;
+  border-radius: 13px;
+  background: #ffffff;
+  box-shadow: 0 5px 22px rgba(62, 42, 95, 0.045);
+}
+
+.edit-form-heading {
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #f0edf4;
+}
+
+.edit-form-heading h2 {
+  margin: 0;
+  color: #3a304c;
+  font-family: "Outfit", sans-serif;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.edit-form-heading p {
+  margin: 7px 0 0;
+  color: #96909f;
+  font-size: 12px;
+}
+
+.edit-transaction-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.edit-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.edit-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.edit-form-group label {
+  color: #514761;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.edit-form-group input,
+.edit-form-group select {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 46px;
+  padding: 12px 13px;
+  border: 1px solid #e5deed;
+  border-radius: 8px;
+  outline: none;
+  background: #ffffff;
+  color: #40364f;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.edit-form-group input:focus,
+.edit-form-group select:focus {
+  border-color: #9275c8;
+  box-shadow: 0 0 0 3px rgba(146, 117, 200, 0.1);
+}
+
+.edit-form-group input::placeholder {
+  color: #aaa3b4;
+}
+
+.edit-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 10px;
+  padding-top: 22px;
+  border-top: 1px solid #f0edf4;
+}
+
+.edit-cancel-button,
+.edit-submit-button {
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.edit-cancel-button {
+  border: 1px solid #e5deed;
+  background: #ffffff;
+  color: #6d647a;
+}
+
+.edit-cancel-button:hover {
+  background: #f7f4fa;
+}
+
+.edit-submit-button {
+  border: none;
+  background: #7555b5;
+  color: #ffffff;
+}
+
+.edit-submit-button:hover {
+  background: #63449f;
+}
+
+.edit-message {
+  padding: 25px 10px;
+  color: #6d647a;
+  font-size: 14px;
+  text-align: center;
+}
+
+.edit-message button {
+  margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+  .edit-transaction-container {
+    padding: 30px 16px 40px;
+  }
+
+  .edit-transaction-heading h1 {
+    font-size: 25px;
+  }
+
+  .edit-transaction-card {
+    padding: 22px 18px;
+  }
+
+  .edit-form-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .edit-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .edit-cancel-button,
+  .edit-submit-button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,196 @@
+
+.add-transaction-page {
+  min-height: 100vh;
+  background: #faf8fd;
+  color: #302744;
+  font-family: "DM Sans", sans-serif;
+}
+
+.add-transaction-container {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 45px 25px 55px;
+}
+
+.add-transaction-heading {
+  margin-bottom: 28px;
+}
+
+.add-transaction-eyebrow {
+  margin: 0 0 10px;
+  color: #896bb9;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.add-transaction-heading h1 {
+  margin: 0;
+  color: #302744;
+  font-family: "Outfit", sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.add-transaction-heading > p:last-child {
+  margin: 9px 0 0;
+  color: #898293;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.add-transaction-card {
+  padding: 32px;
+  border: 1px solid #ece6f4;
+  border-radius: 13px;
+  background: #ffffff;
+  box-shadow: 0 5px 22px rgba(62, 42, 95, 0.045);
+}
+
+.form-card-heading {
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #f0edf4;
+}
+
+.form-card-heading h2 {
+  margin: 0;
+  color: #3a304c;
+  font-family: "Outfit", sans-serif;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.form-card-heading p {
+  margin: 7px 0 0;
+  color: #96909f;
+  font-size: 12px;
+}
+
+.add-transaction-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.add-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.add-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.add-form-group label {
+  color: #514761;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.add-form-group input,
+.add-form-group select {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 46px;
+  padding: 12px 13px;
+  border: 1px solid #e5deed;
+  border-radius: 8px;
+  outline: none;
+  background: #ffffff;
+  color: #40364f;
+  font-family: inherit;
+  font-size: 13px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.add-form-group input::placeholder {
+  color: #aaa3b4;
+}
+
+.add-form-group input:focus,
+.add-form-group select:focus {
+  border-color: #9275c8;
+  box-shadow: 0 0 0 3px rgba(146, 117, 200, 0.1);
+}
+
+.add-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 10px;
+  padding-top: 22px;
+  border-top: 1px solid #f0edf4;
+}
+
+.add-cancel-button,
+.add-submit-button {
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.add-cancel-button {
+  border: 1px solid #e5deed;
+  background: #ffffff;
+  color: #6d647a;
+}
+
+.add-cancel-button:hover {
+  background: #f7f4fa;
+}
+
+.add-submit-button {
+  border: none;
+  background: #7555b5;
+  color: #ffffff;
+}
+
+.add-submit-button:hover {
+  background: #63449f;
+}
+
+.add-transaction-note {
+  margin-top: 22px;
+  color: #9992a2;
+  font-size: 12px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .add-transaction-container {
+    padding: 30px 16px 40px;
+  }
+
+  .add-transaction-heading h1 {
+    font-size: 25px;
+  }
+
+  .add-transaction-card {
+    padding: 22px 18px;
+  }
+
+  .add-form-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .add-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .add-cancel-button,
+  .add-submit-button {
+    width: 100%;
+  }
+}
