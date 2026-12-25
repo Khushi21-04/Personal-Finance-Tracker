@@ -1,10 +1,9 @@
-
+jsx
 import { useState } from "react";
 import axios from "axios";
 import { Link, useNavigate } from "react-router-dom";
 import { useTheme } from "../ThemeContext";
 import "../styles/Login.css";
-import { Wallet } from "lucide-react";
 
 function Login() {
   const navigate = useNavigate();
@@ -51,7 +50,6 @@ function Login() {
 
   return (
     <div className="login-container">
-
       <button
         type="button"
         className="auth-theme-toggle"
@@ -61,9 +59,8 @@ function Login() {
       </button>
 
       <div className="login-card">
-
         <div className="login-brand">
-          <div className="brand-icon"><Wallet size={23} strokeWidth={2} /></div>
+          <div className="brand-icon">₹</div>
           <span>Personal Finance Manager</span>
         </div>
 
@@ -123,7 +120,6 @@ function Login() {
         <div className="login-footer">
           Personal Finance Tracker
         </div>
-
       </div>
     </div>
   );

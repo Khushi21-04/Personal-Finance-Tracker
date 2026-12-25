@@ -1,4 +1,4 @@
-
+jsx
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 
@@ -99,9 +99,7 @@ function Dashboard() {
           <div className="summary-card balance-card">
             <div className="summary-card-top">
               <span className="summary-label">Total Balance</span>
-              <span className="summary-icon"><div className="brand-icon">
-  <Wallet size={23} strokeWidth={2} />
-</div></span>
+              <span className="summary-icon">₹</span>
             </div>
             <h2>{formatAmount(balance)}</h2>
             <p>Your available balance</p>
@@ -207,9 +205,7 @@ function Dashboard() {
                 ) : (
                   <tr>
                     <td colSpan="6" className="empty-transactions">
-                      <div className="empty-icon"><div className="brand-icon">
-  <Wallet size={23} strokeWidth={2} />
-</div></div>
+                      <div className="empty-icon">₹</div>
                       <strong>No transactions yet</strong>
                       <p>Add your first transaction to see it here.</p>
                     </td>

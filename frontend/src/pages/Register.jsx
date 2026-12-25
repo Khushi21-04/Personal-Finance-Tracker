@@ -3,7 +3,6 @@ import { useState } from "react";
 import axios from "axios";
 import { Link } from "react-router-dom";
 import "../styles/Register.css";
-import { Wallet } from "lucide-react";
 
 function Register() {
   const [showPassword, setShowPassword] = useState(false);
@@ -54,9 +53,8 @@ function Register() {
   return (
     <div className="register-container">
       <div className="register-card">
-
         <div className="register-brand">
-          <div className="brand-icon"><Wallet size={23} strokeWidth={2} /></div>
+          <div className="brand-icon">₹</div>
           <span>Personal Finance Manager</span>
         </div>
 
@@ -129,7 +127,6 @@ function Register() {
         <div className="register-footer">
           Personal Finance Tracker
         </div>
-
       </div>
     </div>
   );

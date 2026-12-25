@@ -2,7 +2,6 @@
 import React from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useTheme } from "../ThemeContext";
-import { Wallet } from "lucide-react";
 
 function Navbar() {
   const navigate = useNavigate();
@@ -17,9 +16,9 @@ function Navbar() {
   return (
     <nav className="app-navbar">
       <Link to="/dashboard" className="navbar-brand">
-        <span className="navbar-brand-icon"><div className="brand-icon">
-  <Wallet size={23} strokeWidth={2} />
-</div></span>
+        <span className="navbar-brand-icon">
+          <span className="brand-icon">₹</span>
+        </span>
         <span>Personal Finance Manager</span>
       </Link>
 

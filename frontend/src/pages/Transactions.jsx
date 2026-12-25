@@ -158,7 +158,6 @@ function Transactions() {
       <Navbar />
 
       <main className="transactions-container">
-
         <section className="transactions-hero">
           <div>
             <span className="hero-label">YOUR FINANCIAL SPACE</span>
@@ -170,13 +169,10 @@ function Transactions() {
         </section>
 
         <section className="summary-grid">
-
           <div className="summary-card balance-card">
             <div className="summary-top">
               <span>Available Balance</span>
-              <span className="summary-icon"><div className="brand-icon">
-  <Wallet size={23} strokeWidth={2} />
-</div></span>
+              <span className="summary-icon">₹</span>
             </div>
             <h2>{formatCurrency(balance)}</h2>
             <p>Your current financial balance</p>
@@ -199,7 +195,6 @@ function Transactions() {
             <h2>{formatCurrency(totalExpenses)}</h2>
             <p>Money going out</p>
           </div>
-
         </section>
 
         <section className="form-card">
@@ -214,7 +209,6 @@ function Transactions() {
 
           <form onSubmit={handleSubmit}>
             <div className="form-grid">
-
               <label>
                 Transaction Title
                 <input
@@ -228,9 +222,7 @@ function Transactions() {
               </label>
 
               <label>
-                Amount (<div className="brand-icon">
-  <Wallet size={23} strokeWidth={2} />
-</div>)
+                Amount (₹)
                 <input
                   type="number"
                   name="amount"
@@ -277,7 +269,6 @@ function Transactions() {
                   required
                 />
               </label>
-
             </div>
 
             <div className="form-actions">
@@ -313,9 +304,7 @@ function Transactions() {
 
           {transactions.length === 0 ? (
             <div className="empty-state">
-              <div className="empty-icon"><div className="brand-icon">
-  <Wallet size={23} strokeWidth={2} />
-</div></div>
+              <div className="empty-icon">₹</div>
               <h3>No transactions yet</h3>
               <p>Your transactions will appear here once you add them.</p>
             </div>
@@ -381,7 +370,6 @@ function Transactions() {
             </div>
           )}
         </section>
-
       </main>
     </div>
   );
